@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "ビジュアルランチナビ",
+    "slug": "visual-lunch-navi",
+    "version": "1.0.0",
+    "scheme": "visual-lunch-navi",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B35"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.visuallunchnavi.app",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["comgooglemaps"],
+        "NSLocationWhenInUseUsageDescription": "周辺の美味しい料理を見つけるために位置情報を使用します",
+        "NSCameraUsageDescription": "料理の写真を撮影するためにカメラを使用します",
+        "NSPhotoLibraryUsageDescription": "料理の写真を投稿するためにフォトライブラリにアクセスします"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6B35"
+      },
+      "package": "com.visuallunchnavi.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-image-picker",
+      "expo-camera",
+      [
+        "expo-secure-store",
+        {}
+      ]
+    ]
+  }
+}
